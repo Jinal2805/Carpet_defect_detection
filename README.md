@@ -71,4 +71,4 @@ Intel AI for Manufacturing Certificate Program
 ## 📎 Report Files
 
 - 📊 [Excel Results](carpet_anomaly_full_results.xlsx)
-- 📄 [Heatmap PDF Report]([carpet_heatmap_report.pdf])
+- 📄 [Heatmap PDF Report](https://drive.google.com/file/d/1yxiOKW_95xVBv6A9AFb5w7GXZuQGft38/view?usp=sharing)
